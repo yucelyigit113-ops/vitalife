@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Üyelik & İletişim | VITALIFE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">VITALIFE</div>
+        <nav>
+            <a href="index.html">ANA SAYFA</a>
+            <a href="beslenme.html">BESLENME & DİYET</a>
+            <a href="spor.html">SPOR & EGZERSİZ</a>
+            <a href="iletisim.html" class="active">ÜYELİK & İLETİŞİM</a>
+        </nav>
+    </header>
+
+    <main class="content-main">
+        <div class="form-kapsayici">
+            <h2>Bize Katılın & İletişime Geçin</h2>
+            <p>Sağlıklı yaşam yolculuğunuzda topluluğumuza üye olmak veya sorularınızı iletmek için formu doldurabilirsiniz.</p>
+            
+            <form action="mailto:iletisim@vitalife.com" method="POST" enctype="text/plain" class="iletisim-formu">
+                <div class="form-grup">
+                    <label for="adsoyad">Adınız Soyadınız:</label>
+                    <input type="text" id="adsoyad" name="adsoyad" placeholder="Örn: Ahmet Yılmaz" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="eposta">E-posta Adresiniz:</label>
+                    <input type="email" id="eposta" name="eposta" placeholder="Örn: ahmet@mail.com" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="konu">Başvuru Amacı:</label>
+                    <select id="konu" name="konu">
+                        <option value="uyelik">Üye Olmak İstiyorum</option>
+                        <option value="diyetisyen">Diyetisyen Desteği</option>
+                        <option value="antrenor">Özel Antrenör Talebi</option>
+                        <option value="diger">Genel Soru / Öneri</option>
+                    </select>
+                </div>
+
+                <div class="form-grup">
+                    <label for="mesaj">Mesajınız:</label>
+                    <textarea id="mesaj" name="mesaj" rows="5" placeholder="Mesajınızı buraya yazınız..." required></textarea>
+                </div>
+
+                <button type="submit" class="form-buton">Gönder</button>
+            </form>
+        </div>
+    </main>
+
+    <div class="footer-banner">
+        <p>© 2026 VITALIFE. Tüm Hakları Saklıdır.</p>
+    </div>
+
+</body>
+</html>
